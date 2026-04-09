@@ -6,8 +6,8 @@ Sistema de gestión comercial desarrollado con Angular y .NET. Admite gestión d
 
 ## Stack Tecnológico
 
-- **Frontend**: Angular 21 + Tailwind CSS
-- **Backend**: .NET 9 + ASP.NET Core
+- **Frontend**: Angular + Tailwind CSS
+- **Backend**: .NET 8 + ASP.NET Core
 - **Base de datos**: SQL Server
 - **Arquitectura**: Clean Architecture (CQRS)
 
@@ -26,9 +26,9 @@ Sistema de gestión comercial desarrollado con Angular y .NET. Admite gestión d
 
 ## Requisitos
 
-- .NET 9 SDK
+- .NET 8 SDK
 - Node.js 18+
-- Angular CLI 21
+- Angular CLI 
 - SQL Server
 
 ## Configuración
@@ -60,4 +60,4 @@ ng serve
 
 ---
 
-Desarrollado con ❤️
+Desarrollado 
